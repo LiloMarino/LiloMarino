@@ -27,9 +27,11 @@
 
 <p align="center">
   <a href="https://github.com/LiloMarino/SimuladorFinanceiro"><img width="49%" alt="SimuladorFinanceiro" src="assets/projetos/simulador-financeiro.svg" /></a>
-  <a href="https://github.com/LiloMarino/Finance-Manager"><img width="49%" alt="Finance-Manager" src="assets/projetos/finance-manager.svg" /></a>
   <a href="https://github.com/LiloMarino/MediaTagger"><img width="49%" alt="MediaTagger" src="assets/projetos/media-tagger.svg" /></a>
-  <a href="https://github.com/LiloMarino/Utilitarios-Financeiros"><img width="49%" alt="Utilitarios-Financeiros" src="assets/projetos/utilitarios-financeiros.svg" /></a>
+  <a href="https://github.com/LiloMarino/Finance-Manager"><img width="49%" alt="Finance-Manager" src="assets/projetos/finance-manager.svg" /></a>
+  <a href="https://github.com/LiloMarino/TranslatorOCR"><img width="49%" alt="TranslatorOCR" src="assets/projetos/translator-ocr.svg" /></a>
   <a href="https://github.com/LiloMarino/EconomicStatistics"><img width="49%" alt="EconomicStatistics" src="assets/projetos/economic-statistics.svg" /></a>
+  <a href="https://github.com/LiloMarino/EvolutionaryChess"><img width="49%" alt="EvolutionaryChess" src="assets/projetos/evolutionary-chess.svg" /></a>
+  <a href="https://github.com/LiloMarino/Function-Predictor"><img width="49%" alt="Function-Predictor" src="assets/projetos/function-predictor.svg" /></a>
   <a href="https://github.com/RPG-Engineers/Quiz-RPG"><img width="49%" alt="Quiz-RPG" src="assets/projetos/quiz-rpg.svg" /></a>
 </p>
