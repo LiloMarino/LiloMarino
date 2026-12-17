@@ -23,19 +23,13 @@
 ## 🛠 Habilidades
 
 <p align="center">
-  <img alt="C" title="C" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />&nbsp;
-  <img alt="C++" title="C++" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />&nbsp;
   <img alt="Python" title="Python" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />&nbsp;
-  <img alt="Java" title="Java" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />&nbsp;
-  <img alt="PHP" title="PHP" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />&nbsp;
-  <img alt="TypeScript" title="TypeScript" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-</p>
-<p align="center">
+  <img alt="TypeScript" title="TypeScript" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />&nbsp;
   <img alt="React" title="React" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />&nbsp;
-  <img alt="Next.js" title="Next.js" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />&nbsp;
-  <img alt="Bootstrap" title="Bootstrap" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" />&nbsp;
-  <img alt="MySQL" title="MySQL" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />&nbsp;
-  <img alt="PostgreSQL" title="PostgreSQL" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+  <img alt="FastAPI" title="FastAPI" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" />&nbsp;
+  <img alt="PostgreSQL" title="PostgreSQL" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />&nbsp;
+  <img alt="SQLite" title="SQLite" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" />&nbsp;
+  <img alt="Tailwind CSS" title="Tailwind CSS" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
 </p>
 
 ## 💻 Portfólio/Projetos
