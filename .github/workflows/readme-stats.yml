@@ -1,0 +1,57 @@
+name: Atualizar cards de estatísticas
+
+on:
+  schedule:
+    - cron: "0 9 * * 1" # Toda segunda às 06:00 (horário de Brasília)
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/readme-stats.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-stats
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - name: Gerar card de estatísticas
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=LiloMarino&theme=dark&show_icons=true&show=reviews&hide_border=true&locale=pt-br
+          path: assets/estatisticas/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Gerar card de linguagens
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=LiloMarino&theme=dark&hide_border=true&layout=compact&langs_count=6&locale=pt-br
+          path: assets/estatisticas/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Gerar card do WakaTime
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: wakatime
+          options: username=LiloMarino&layout=compact&theme=dark&hide_border=true&langs_count=8&locale=pt-br
+          path: assets/estatisticas/wakatime.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Commitar os cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/estatisticas/*.svg
+          git commit -m "chore: Atualizados os cards de estatísticas" || exit 0
+          git push
