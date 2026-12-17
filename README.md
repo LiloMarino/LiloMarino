@@ -11,13 +11,13 @@
 ## 📊 Estatísticas
 
 <div align="center">
-  <img height="170" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=LiloMarino&theme=dark&show_icons=true&show=reviews&hide_border=true&locale=pt-br" />
-  <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LiloMarino&theme=dark&hide_border=true&layout=compact&langs_count=6&locale=pt-br" />
+  <img height="195" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=LiloMarino&theme=dark&show_icons=true&show=reviews&hide_border=true&locale=pt-br" />
+  <img height="195" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LiloMarino&theme=dark&hide_border=true&layout=compact&langs_count=6&locale=pt-br" />
 </div>
 
 <div align="center">
   <img width="760" alt="Sequência de contribuições" src="https://github-readme-streak-stats-sable-seven.vercel.app/?user=LiloMarino&theme=dark&hide_border=true&locale=pt_BR" />
-  <img width="760" alt="Tempo de programação no WakaTime" src="https://github-readme-stats.vercel.app/api/wakatime?username=LiloMarino&layout=compact&theme=dark&hide_border=true&locale=pt-br" />
+  <img width="760" alt="Tempo de programação no WakaTime" src="https://github-readme-stats.vercel.app/api/wakatime?username=LiloMarino&layout=compact&langs_count=10&theme=dark&hide_border=true&locale=pt-br" />
 </div>
 
 ## 🛠 Habilidades
@@ -42,7 +42,7 @@
 
 <p align="center">
   <a href="https://github.com/LiloMarino/SimuladorFinanceiro"><img alt="SimuladorFinanceiro" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=SimuladorFinanceiro&theme=dark&hide_border=true" /></a>
-  <a href="https://github.com/LiloMarino/Comparador-Renda-Fixa"><img alt="Comparador-Renda-Fixa" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=Comparador-Renda-Fixa&theme=dark&hide_border=true" /></a>
+  <a href="https://github.com/LiloMarino/Utilitarios-Financeiros"><img alt="Utilitarios-Financeiros" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=Utilitarios-Financeiros&theme=dark&hide_border=true" /></a>
   <a href="https://github.com/RPG-Engineers/Quiz-RPG"><img alt="Quiz-RPG" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=RPG-Engineers&repo=Quiz-RPG&theme=dark&hide_border=true" /></a>
   <a href="https://github.com/LiloMarino/todo-list"><img alt="todo-list" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=todo-list&theme=dark&hide_border=true" /></a>
   <a href="https://github.com/LiloMarino/ControleFinanceiro"><img alt="ControleFinanceiro" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=ControleFinanceiro&theme=dark&hide_border=true" /></a>
