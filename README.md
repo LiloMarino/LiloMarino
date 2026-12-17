@@ -1,36 +1,33 @@
-# Olá, eu sou o Murilo! 👋
+<h1 align="center">Olá, eu sou o Murilo! 👋</h1>
+
+<p align="center">
+  Estudante de Ciência da Computação na <b>UEL</b> · Londrina - PR
+</p>
+
+## 📊 Estatísticas
 
 <div align="center">
-    <img height="192em" src="https://github-readme-stats-gray-chi-27.vercel.app/api?username=LiloMarino&theme=dark&show_icons=true&show=reviews&hide_border=true&count_private=true" />
-    <img height="192em" src="https://github-readme-stats-gray-chi-27.vercel.app/api/top-langs/?username=LiloMarino&theme=dark&show_icons=true&hide_border=true&layout=compact&langs_count=6" />
-    <img width="762em" src="https://github-readme-streak-stats-sable-seven.vercel.app/?user=LiloMarino&theme=dark" />
-    <img width="762em" src="https://github-readme-stats-gray-chi-27.vercel.app/api/wakatime?username=LiloMarino&layout=compact&theme=dark" />
+  <img height="195" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=LiloMarino&theme=dark&show_icons=true&show=reviews&hide_border=true&locale=pt-br" />
+  <img height="195" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LiloMarino&theme=dark&hide_border=true&layout=compact&langs_count=6&locale=pt-br" />
 </div>
 
 ## 🛠 Habilidades
 
 <p align="center">
-    <img alt="C" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"  />
-    <img alt="C++" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
-    <img alt="Python" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-    <img alt="Java" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-    <img alt="PHP" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-    <img alt="React" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-    <img alt="Typescript" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-    <img alt="Bootstrap" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" />
-    <img alt="MySQL" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" />    
-    <img alt="NextJS" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />
-    <img alt="PostgreSQL" height="50" width="50 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" />          
+  <img alt="Python" title="Python" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />&nbsp;
+  <img alt="TypeScript" title="TypeScript" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />&nbsp;
+  <img alt="React" title="React" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />&nbsp;
+  <img alt="FastAPI" title="FastAPI" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" />&nbsp;
+  <img alt="PostgreSQL" title="PostgreSQL" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />&nbsp;
+  <img alt="SQLite" title="SQLite" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" />&nbsp;
+  <img alt="Tailwind CSS" title="Tailwind CSS" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
 </p>
 
-## 💻 Portfólio/Projetos
+## 💻 Projetos
 
-[![Readme Card](https://github-readme-stats-gray-chi-27.vercel.app/api/pin/?username=LiloMarino&repo=SimuladorFinanceiro)](https://github.com/LiloMarino/SimuladorFinanceiro)
-[![Readme Card](https://github-readme-stats-gray-chi-27.vercel.app/api/pin/?username=LiloMarino&repo=Quiz-RPG)](https://github.com/LiloMarino/Quiz-RPG)
-[![Readme Card](https://github-readme-stats-gray-chi-27.vercel.app/api/pin/?username=LiloMarino&repo=todo-list)](https://github.com/LiloMarino/todo-list)
-[![Readme Card](https://github-readme-stats-gray-chi-27.vercel.app/api/pin/?username=LiloMarino&repo=ControleFinanceiro)](https://github.com/LiloMarino/ControleFinanceiro)
-[![Readme Card](https://github-readme-stats-gray-chi-27.vercel.app/api/pin/?username=LiloMarino&repo=Learning-Cheat-Sheets)](https://github.com/LiloMarino/Learning-Cheat-Sheets)
-[![Readme Card](https://github-readme-stats-gray-chi-27.vercel.app/api/pin/?username=LiloMarino&repo=Leitura-de-Carteirinha)](https://github.com/LiloMarino/Leitura-de-Carteirinha)
-[![Readme Card](https://github-readme-stats-gray-chi-27.vercel.app/api/pin/?username=LiloMarino&repo=Fazenda-ED)](https://github.com/LiloMarino/Fazenda-ED)
-[![Readme Card](https://github-readme-stats-gray-chi-27.vercel.app/api/pin/?username=LiloMarino&repo=Comparador-Renda-Fixa)](https://github.com/LiloMarino/Comparador-Renda-Fixa)
-[![Readme Card](https://github-readme-stats-gray-chi-27.vercel.app/api/pin/?username=sb-uel&repo=ProjetoFliperama)](https://github.com/sb-uel/ProjetoFliperama)
+- **[SimuladorFinanceiro](https://github.com/LiloMarino/SimuladorFinanceiro)**: simulador de investimentos do mercado brasileiro, com versões para Windows, Linux e macOS.
+- **[Finance-Manager](https://github.com/LiloMarino/Finance-Manager)**: dashboard pessoal de investimentos com carteira, rentabilidade, proventos e imposto de renda, tudo rodando local.
+- **[MediaTagger](https://github.com/LiloMarino/MediaTagger)**: rotula fotos e vídeos com um modelo de visão rodando na própria máquina e leva as tags para o digiKam.
+- **[Utilitarios-Financeiros](https://github.com/LiloMarino/Utilitarios-Financeiros)**: comparador de investimentos de renda fixa.
+- **[EconomicStatistics](https://github.com/LiloMarino/EconomicStatistics)**: acompanha a economia brasileira juntando dados do BCB, do IBGE e do Tesouro, e explica cada número.
+- **[Quiz-RPG](https://github.com/RPG-Engineers/Quiz-RPG)**: aplicação web feita em equipe que ajuda a montar um personagem de D&D por meio de um questionário.
