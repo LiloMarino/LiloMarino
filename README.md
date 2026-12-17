@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Murilo! 👋</h1>
 
 <p align="center">
-  Estudante de Ciência da Computação na <b>UEL</b> · Londrina - PR
+  Formado em Ciência da Computação pela <b>UEL</b> · Londrina - PR
 </p>
 
 ## 📊 Estatísticas
