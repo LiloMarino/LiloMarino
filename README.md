@@ -4,20 +4,11 @@
   Estudante de Ciência da Computação na <b>UEL</b> · Londrina - PR
 </p>
 
-<p align="center">
-  <a href="https://github.com/LiloMarino?tab=followers"><img alt="Seguidores" src="https://img.shields.io/github/followers/LiloMarino?label=Seguidores&style=for-the-badge&logo=github&color=181717" /></a>
-</p>
-
 ## 📊 Estatísticas
 
 <div align="center">
   <img height="195" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=LiloMarino&theme=dark&show_icons=true&show=reviews&hide_border=true&locale=pt-br" />
   <img height="195" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LiloMarino&theme=dark&hide_border=true&layout=compact&langs_count=6&locale=pt-br" />
-</div>
-
-<div align="center">
-  <img width="760" alt="Sequência de contribuições" src="https://github-readme-streak-stats-sable-seven.vercel.app/?user=LiloMarino&theme=dark&hide_border=true&locale=pt_BR" />
-  <img width="760" alt="Tempo de programação no WakaTime" src="https://github-readme-stats.vercel.app/api/wakatime?username=LiloMarino&layout=compact&langs_count=10&theme=dark&hide_border=true&locale=pt-br" />
 </div>
 
 ## 🛠 Habilidades
@@ -32,16 +23,11 @@
   <img alt="Tailwind CSS" title="Tailwind CSS" height="48" width="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
 </p>
 
-## 💻 Portfólio/Projetos
+## 💻 Projetos
 
-<p align="center">
-  <a href="https://github.com/LiloMarino/SimuladorFinanceiro"><img alt="SimuladorFinanceiro" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=SimuladorFinanceiro&theme=dark&hide_border=true" /></a>
-  <a href="https://github.com/LiloMarino/Utilitarios-Financeiros"><img alt="Utilitarios-Financeiros" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=Utilitarios-Financeiros&theme=dark&hide_border=true" /></a>
-  <a href="https://github.com/RPG-Engineers/Quiz-RPG"><img alt="Quiz-RPG" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=RPG-Engineers&repo=Quiz-RPG&theme=dark&hide_border=true" /></a>
-  <a href="https://github.com/LiloMarino/todo-list"><img alt="todo-list" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=todo-list&theme=dark&hide_border=true" /></a>
-  <a href="https://github.com/LiloMarino/ControleFinanceiro"><img alt="ControleFinanceiro" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=ControleFinanceiro&theme=dark&hide_border=true" /></a>
-  <a href="https://github.com/LiloMarino/Learning-Cheat-Sheets"><img alt="Learning-Cheat-Sheets" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=Learning-Cheat-Sheets&theme=dark&hide_border=true" /></a>
-  <a href="https://github.com/LiloMarino/Leitura-de-Carteirinha"><img alt="Leitura-de-Carteirinha" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=Leitura-de-Carteirinha&theme=dark&hide_border=true" /></a>
-  <a href="https://github.com/LiloMarino/Fazenda-ED"><img alt="Fazenda-ED" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=LiloMarino&repo=Fazenda-ED&theme=dark&hide_border=true" /></a>
-  <a href="https://github.com/sb-uel/ProjetoFliperama"><img alt="ProjetoFliperama" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=sb-uel&repo=ProjetoFliperama&theme=dark&hide_border=true" /></a>
-</p>
+- **[SimuladorFinanceiro](https://github.com/LiloMarino/SimuladorFinanceiro)**: simulador de investimentos do mercado brasileiro, com versões para Windows, Linux e macOS.
+- **[Finance-Manager](https://github.com/LiloMarino/Finance-Manager)**: dashboard pessoal de investimentos com carteira, rentabilidade, proventos e imposto de renda, tudo rodando local.
+- **[MediaTagger](https://github.com/LiloMarino/MediaTagger)**: rotula fotos e vídeos com um modelo de visão rodando na própria máquina e leva as tags para o digiKam.
+- **[Utilitarios-Financeiros](https://github.com/LiloMarino/Utilitarios-Financeiros)**: comparador de investimentos de renda fixa.
+- **[EconomicStatistics](https://github.com/LiloMarino/EconomicStatistics)**: acompanha a economia brasileira juntando dados do BCB, do IBGE e do Tesouro, e explica cada número.
+- **[Quiz-RPG](https://github.com/RPG-Engineers/Quiz-RPG)**: aplicação web feita em equipe que ajuda a montar um personagem de D&D por meio de um questionário.
