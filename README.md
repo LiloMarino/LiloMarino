@@ -25,9 +25,11 @@
 
 ## 💻 Projetos
 
-- **[SimuladorFinanceiro](https://github.com/LiloMarino/SimuladorFinanceiro)**: simulador de investimentos do mercado brasileiro, com versões para Windows, Linux e macOS.
-- **[Finance-Manager](https://github.com/LiloMarino/Finance-Manager)**: dashboard pessoal de investimentos com carteira, rentabilidade, proventos e imposto de renda, tudo rodando local.
-- **[MediaTagger](https://github.com/LiloMarino/MediaTagger)**: rotula fotos e vídeos com um modelo de visão rodando na própria máquina e leva as tags para o digiKam.
-- **[Utilitarios-Financeiros](https://github.com/LiloMarino/Utilitarios-Financeiros)**: comparador de investimentos de renda fixa.
-- **[EconomicStatistics](https://github.com/LiloMarino/EconomicStatistics)**: acompanha a economia brasileira juntando dados do BCB, do IBGE e do Tesouro, e explica cada número.
-- **[Quiz-RPG](https://github.com/RPG-Engineers/Quiz-RPG)**: aplicação web feita em equipe que ajuda a montar um personagem de D&D por meio de um questionário.
+<p align="center">
+  <a href="https://github.com/LiloMarino/SimuladorFinanceiro"><img width="49%" alt="SimuladorFinanceiro" src="assets/projetos/simulador-financeiro.svg" /></a>
+  <a href="https://github.com/LiloMarino/Finance-Manager"><img width="49%" alt="Finance-Manager" src="assets/projetos/finance-manager.svg" /></a>
+  <a href="https://github.com/LiloMarino/MediaTagger"><img width="49%" alt="MediaTagger" src="assets/projetos/media-tagger.svg" /></a>
+  <a href="https://github.com/LiloMarino/Utilitarios-Financeiros"><img width="49%" alt="Utilitarios-Financeiros" src="assets/projetos/utilitarios-financeiros.svg" /></a>
+  <a href="https://github.com/LiloMarino/EconomicStatistics"><img width="49%" alt="EconomicStatistics" src="assets/projetos/economic-statistics.svg" /></a>
+  <a href="https://github.com/RPG-Engineers/Quiz-RPG"><img width="49%" alt="Quiz-RPG" src="assets/projetos/quiz-rpg.svg" /></a>
+</p>
