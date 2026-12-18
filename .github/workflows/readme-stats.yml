@@ -34,7 +34,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=LiloMarino&theme=dark&hide_border=true&layout=compact&langs_count=6&locale=pt-br
+          options: username=LiloMarino&theme=dark&hide_border=true&layout=compact&langs_count=6&hide=jupyter%20notebook,glsl&locale=pt-br
           path: assets/estatisticas/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
