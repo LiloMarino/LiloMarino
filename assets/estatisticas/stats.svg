@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Estat&#237;sticas do GitHub de Murilo, Rank: A-</title>
-        <desc id="descId">Total de estrelas: 12, Total de Commits  (Ano passado) : 2241, Total de PRs: 92, Total de PRs revisados: 7, Total de Issues: 360, Contribuiu para (ano passado): 2</desc>
+        <desc id="descId">Total de estrelas: 12, Total de Commits  (Ano passado) : 2244, Total de PRs: 92, Total de PRs revisados: 7, Total de Issues: 360, Contribuiu para (ano passado): 2</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 91.91817343184768;
+        stroke-dashoffset: 91.91747863553137;
       }
     }
   
