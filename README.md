@@ -30,12 +30,12 @@
 ## 💻 Projetos
 
 <p align="center">
-  <a href="https://github.com/LiloMarino/SimuladorFinanceiro"><img width="49%" alt="SimuladorFinanceiro" src="assets/projetos/simulador-financeiro.svg" /></a>
-  <a href="https://github.com/LiloMarino/MediaTagger"><img width="49%" alt="MediaTagger" src="assets/projetos/media-tagger.svg" /></a>
-  <a href="https://github.com/LiloMarino/Finance-Manager"><img width="49%" alt="Finance-Manager" src="assets/projetos/finance-manager.svg" /></a>
-  <a href="https://github.com/LiloMarino/TranslatorOCR"><img width="49%" alt="TranslatorOCR" src="assets/projetos/translator-ocr.svg" /></a>
-  <a href="https://github.com/LiloMarino/EconomicStatistics"><img width="49%" alt="EconomicStatistics" src="assets/projetos/economic-statistics.svg" /></a>
-  <a href="https://github.com/LiloMarino/EvolutionaryChess"><img width="49%" alt="EvolutionaryChess" src="assets/projetos/evolutionary-chess.svg" /></a>
-  <a href="https://github.com/LiloMarino/Function-Predictor"><img width="49%" alt="Function-Predictor" src="assets/projetos/function-predictor.svg" /></a>
-  <a href="https://github.com/RPG-Engineers/Quiz-RPG"><img width="49%" alt="Quiz-RPG" src="assets/projetos/quiz-rpg.svg" /></a>
+  <a href="https://github.com/LiloMarino/SimuladorFinanceiro"><img width="49%" alt="SimuladorFinanceiro" src="https://github-stats-extended-two-sable.vercel.app/api/pin/?username=LiloMarino&repo=SimuladorFinanceiro&theme=dark&hide_border=true&locale=pt-br" /></a>
+  <a href="https://github.com/LiloMarino/MediaTagger"><img width="49%" alt="MediaTagger" src="https://github-stats-extended-two-sable.vercel.app/api/pin/?username=LiloMarino&repo=MediaTagger&theme=dark&hide_border=true&locale=pt-br" /></a>
+  <a href="https://github.com/LiloMarino/Finance-Manager"><img width="49%" alt="Finance-Manager" src="https://github-stats-extended-two-sable.vercel.app/api/pin/?username=LiloMarino&repo=Finance-Manager&theme=dark&hide_border=true&locale=pt-br" /></a>
+  <a href="https://github.com/LiloMarino/TranslatorOCR"><img width="49%" alt="TranslatorOCR" src="https://github-stats-extended-two-sable.vercel.app/api/pin/?username=LiloMarino&repo=TranslatorOCR&theme=dark&hide_border=true&locale=pt-br" /></a>
+  <a href="https://github.com/LiloMarino/EconomicStatistics"><img width="49%" alt="EconomicStatistics" src="https://github-stats-extended-two-sable.vercel.app/api/pin/?username=LiloMarino&repo=EconomicStatistics&theme=dark&hide_border=true&locale=pt-br" /></a>
+  <a href="https://github.com/LiloMarino/EvolutionaryChess"><img width="49%" alt="EvolutionaryChess" src="https://github-stats-extended-two-sable.vercel.app/api/pin/?username=LiloMarino&repo=EvolutionaryChess&theme=dark&hide_border=true&locale=pt-br" /></a>
+  <a href="https://github.com/LiloMarino/Function-Predictor"><img width="49%" alt="Function-Predictor" src="https://github-stats-extended-two-sable.vercel.app/api/pin/?username=LiloMarino&repo=Function-Predictor&theme=dark&hide_border=true&locale=pt-br" /></a>
+  <a href="https://github.com/RPG-Engineers/Quiz-RPG"><img width="49%" alt="Quiz-RPG" src="https://github-stats-extended-two-sable.vercel.app/api/pin/?username=RPG-Engineers&repo=Quiz-RPG&theme=dark&hide_border=true&locale=pt-br" /></a>
 </p>
